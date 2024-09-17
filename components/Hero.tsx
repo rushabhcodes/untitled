@@ -81,7 +81,7 @@ export const Hero = () => {
       <div className="grid lg:grid-cols-2 gap-10 py-10">
         <div className="relative h-96 bg-gradient-to-r from-[#61DAFB] via-[#1fc0f1] to-[#03a3d7] rounded-3xl">
         <span className="absolute right-0 p-4 text-xl">
-            WORK{" "}
+            WORKS{" "}
             <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
           </span>
         </div>
