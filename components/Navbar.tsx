@@ -13,12 +13,11 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 
-import { ArrowTopRightIcon, GitHubLogoIcon } from "@radix-ui/react-icons";
+import { ArrowTopRightIcon } from "@radix-ui/react-icons";
 import { Button, buttonVariants } from "./ui/button";
-import { ArrowBigLeftIcon, Menu } from "lucide-react";
+import {  Menu } from "lucide-react";
 import { ModeToggle } from "./mode-toggle";
 import { LogoIcon } from "./Icons";
-import Link from "next/link";
 
 interface RouteProps {
   href: string;
