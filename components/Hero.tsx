@@ -15,7 +15,7 @@ const avatarUrls = [
 export const Hero = () => {
   return (
     <section>
-      <div className=" relative container grid lg:grid-cols-2 place-items-center py-12 md:py-20 gap-10">
+      <div className=" relative container grid lg:grid-cols-2 place-items-center pl-0 py-12 md:py-20 gap-10">
         <div className="text-center lg:text-start space-y-6">
           <main className="text-5xl md:text-6xl font-bold">
             <h1 className="inline">
@@ -79,8 +79,13 @@ export const Hero = () => {
         <AvatarCircles numPeople={99} avatarUrls={avatarUrls} />
       </div>
       <div className="grid lg:grid-cols-2 gap-10 py-10">
-        <div className="h-96 bg-gradient-to-r from-[#61DAFB] via-[#1fc0f1] to-[#03a3d7] rounded-3xl"></div>
-        <div className="relative bg-gradient-to-r from-[#F596D3]  to-[#D247BF] rounded-3xl -top-16">
+        <div className="relative h-96 bg-gradient-to-r from-[#61DAFB] via-[#1fc0f1] to-[#03a3d7] rounded-3xl">
+        <span className="absolute right-0 p-4 text-xl">
+            WORK{" "}
+            <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
+          </span>
+        </div>
+        <div className="h-96 relative bg-gradient-to-r from-[#F596D3]  to-[#D247BF] rounded-3xl lg:-top-16">
           <span className="absolute right-0 p-4 text-xl">
             SERVICES{" "}
             <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
