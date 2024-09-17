@@ -1,8 +1,7 @@
 import { Button } from "./ui/button";
-import { buttonVariants } from "./ui/button";
-import { HeroCards } from "./HeroCards";
-import { ArrowTopRightIcon, GitHubLogoIcon } from "@radix-ui/react-icons";
-import { ArrowBigUpDashIcon } from "lucide-react";
+
+import { ArrowTopRightIcon } from "@radix-ui/react-icons";
+
 import AvatarCircles from "./magicui/avatar-circles";
 
 const avatarUrls = [
@@ -77,7 +76,10 @@ export const Hero = () => {
       <div className="grid lg:grid-cols-2 gap-10 py-10">
         <div className="h-96 bg-gradient-to-r from-[#61DAFB] via-[#1fc0f1] to-[#03a3d7] rounded-3xl"></div>
         <div className="relative bg-gradient-to-r from-[#F596D3]  to-[#D247BF] rounded-3xl -top-16">
-          <span className="absolute right-0 p-4 text-xl">SERVICES <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" /></span>
+          <span className="absolute right-0 p-4 text-xl">
+            SERVICES{" "}
+            <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
+          </span>
         </div>
       </div>
     </section>
