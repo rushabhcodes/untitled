@@ -3,6 +3,7 @@ import { Button } from "./ui/button";
 import { ArrowTopRightIcon } from "@radix-ui/react-icons";
 
 import AvatarCircles from "./magicui/avatar-circles";
+import NumberTicker from "./magicui/number-ticker";
 
 const avatarUrls = [
   "https://avatars.githubusercontent.com/u/16860528",
@@ -49,13 +50,17 @@ export const Hero = () => {
           {/* <HeroCards /> */}
           <div className="flex justify-center items-center gap-10">
             <div>
-              <div className="font-extrabold text-3xl">4</div>
+              <div className="font-extrabold text-3xl">
+                <NumberTicker value={4} />
+              </div>
               <div>
                 <span className="block">PROJECTS</span> COMPLETED
               </div>
             </div>
             <div>
-              <div className="font-extrabold text-3xl">3+</div>
+              <div className="font-extrabold text-3xl">
+                <NumberTicker value={3}     />+
+              </div>
               <div>
                 <span className="block">YEARS</span>EXPERIENCE
               </div>
