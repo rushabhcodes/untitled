@@ -46,7 +46,7 @@ const routeList: RouteProps[] = [
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   return (
-    <header className="sticky  top-0 z-40 w-full">
+    <header className="sticky  top-4 z-40 w-full">
       <NavigationMenu className="mx-auto">
         <NavigationMenuList className="container h-14 px-4 w-screen flex justify-between ">
           <NavigationMenuItem className="font-bold flex">
@@ -56,7 +56,7 @@ export const Navbar = () => {
               className="ml-2 font-bold text-xl flex"
             >
               <LogoIcon />
-              ShadcnUI/React
+              
             </a>
           </NavigationMenuItem>
 
@@ -87,9 +87,12 @@ export const Navbar = () => {
                       key={label}
                       href={href}
                       onClick={() => setIsOpen(false)}
-                      className={buttonVariants({ variant: "ghost" })}
-                    >
+                      className={buttonVariants({ variant: "ghost" }) }
+                    ><span className="text-3xl">
                       {label}
+                      
+                      
+                      </span>
                     </a>
                   ))}
                   <Button className=" gap-2 rounded-full">
@@ -108,7 +111,7 @@ export const Navbar = () => {
                 rel="noreferrer noopener"
                 href={route.href}
                 key={i}
-                className={`text-[17px] ${buttonVariants({
+                className={`text-[20px] ${buttonVariants({
                   variant: "ghost",
                 })}`}
               >
@@ -119,7 +122,7 @@ export const Navbar = () => {
 
           <div className="hidden md:flex gap-2">
             <ModeToggle />
-            <Button className=" gap-2 rounded-full">
+            <Button className="text-xl gap-2 rounded-full">
               Contact Us
               <ArrowTopRightIcon className="w-6 h-6 p-1 bg-white text-black rounded-full" />
             </Button>

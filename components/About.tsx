@@ -1,5 +1,5 @@
 import { Statistics } from "./Statistics";
-import growth from "../assets/growth.png";
+import growth from "../assets/about-company.png";
 import Image from "next/image";
 
 export const About = () => {
@@ -24,7 +24,7 @@ export const About = () => {
                 Company
               </h2>
               <p className="text-xl text-muted-foreground mt-4">
-              We are 100% committed to taking your startup from zero to step hundred.       
+              We are 100% committed to taking your startup from zero to hundred.       
               </p>
             </div>
 

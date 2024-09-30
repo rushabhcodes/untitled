@@ -1,4 +1,7 @@
 import { Button } from "./ui/button";
+import Image from "next/image";
+import web_designing from "@/assets/web_designing.png";
+import works from "@/assets/works.png"
 
 import { ArrowTopRightIcon } from "@radix-ui/react-icons";
 
@@ -15,21 +18,21 @@ const avatarUrls = [
 export const Hero = () => {
   return (
     <section>
-      <div className=" relative container grid lg:grid-cols-2 place-items-center py-12 md:py-20 gap-10">
-        <div className="text-center lg:text-start space-y-6">
-          <main className="text-5xl md:text-6xl font-bold">
+      <div className=" relative container grid lg:grid-cols-4 place-items-center py-12 md:py-20 gap-10">
+        <div className="text-center lg:text-start space-y-6 col-span-3">
+          <main className="text-5xl md:text-7xl font-bold">
             <h1 className="inline">
               THE DIGITAL{" "}
-              <div className="h-11 w-40 inline-block relative bg-gradient-to-r dark:from-transparent dark:to-indigo-700 from-white to-indigo-700 object-right-top">
+              <div className="h-14 w-56 inline-block relative bg-gradient-to-r dark:from-transparent dark:to-indigo-700 from-white to-indigo-700 object-right-top">
                 <ArrowTopRightIcon className="h-8 w-8 inline-block absolute -top-3 -right-3 text-background bg-foreground rounded-full" />
               </div>
-              <span className="inline bg-gradient-to-r from-[#F596D3]  to-[#D247BF] text-transparent bg-clip-text">
+              <span className="inline bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-transparent bg-clip-text">
                 AGENCY
               </span>{" "}
             </h1>{" "}
             FOR{" "}
             <h2 className="inline">
-              <span className="inline bg-gradient-to-r from-[#61DAFB] via-[#1fc0f1] to-[#03a3d7] text-transparent bg-clip-text">
+              <span className="inline bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-transparent bg-clip-text">
                 FINEST
               </span>{" "}
               SOLUTIONS
@@ -46,7 +49,7 @@ export const Hero = () => {
         </div>
 
         {/* Hero cards sections */}
-        <div className="lg:absolute z-10 lg:-rotate-90 lg:gap-10 lg:right-0">
+        <div className=" col-span-1 lg:absolute z-10 lg:-rotate-90 lg:gap-10 lg:right-0">
           {/* <HeroCards /> */}
           <div className="flex justify-center items-center gap-10">
             <div>
@@ -79,17 +82,20 @@ export const Hero = () => {
         <AvatarCircles numPeople={99} avatarUrls={avatarUrls} />
       </div>
       <div className="grid lg:grid-cols-2 gap-10 py-10">
-        <div className="relative h-96 bg-gradient-to-r from-[#61DAFB] via-[#1fc0f1] to-[#03a3d7] rounded-3xl">
+        <div className="relative h-96 bg-gradient-to-r from-purple-500 via-indigo-500 to-blue-500  rounded-3xl">
         <span className="absolute right-0 p-4 text-xl">
             WORKS{" "}
-            <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
+            <ArrowTopRightIcon className="h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
           </span>
+          <Image src={works} alt={""} className="flex justify-center items-center pt-6 pl-16 " height={400} width={400} ></Image>
+       
         </div>
         <div className="h-96 relative bg-gradient-to-r from-[#F596D3]  to-[#D247BF] rounded-3xl lg:-top-16">
           <span className="absolute right-0 p-4 text-xl">
             SERVICES{" "}
             <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
           </span>
+          <Image src={web_designing} alt={""} className="flex justify-center items-center pt-10 pl-10 " height={500} width={500} ></Image>
         </div>
       </div>
     </section>

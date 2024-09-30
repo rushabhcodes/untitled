@@ -10,16 +10,16 @@ export const Statistics = () => {
       description: "Users",
     },
     {
-      quantity: "1.8K+",
-      description: "Subscribers",
+      quantity: "3",
+      description: "Team Size",
     },
     {
-      quantity: "112",
-      description: "Downloads",
+      quantity: "3+",
+      description: "Experience",
     },
     {
-      quantity: "4",
-      description: "Products",
+      quantity: "4+",
+      description: "Clients",
     },
   ];
 

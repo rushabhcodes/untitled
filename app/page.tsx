@@ -1,4 +1,5 @@
 import { About } from "@/components/About";
+import { Clients } from "@/components/Clients";
 import { Cta } from "@/components/Cta";
 import { FAQ } from "@/components/FAQ";
 import { Features } from "@/components/Features";
@@ -9,7 +10,6 @@ import { Navbar } from "@/components/Navbar";
 import { Pricing } from "@/components/Pricing";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { Services } from "@/components/Services";
-import { Sponsors } from "@/components/Sponsors";
 import { Team } from "@/components/Team";
 import { Testimonials } from "@/components/Testimonials";
 
@@ -18,7 +18,7 @@ export default function Home() {
     <div className="items-center justify-items-center min-h-screen px-8 pb-20 gap-16 sm:px-20 font-[family-name:var(--font-geist-sans)]">
       <Navbar/>
       <Hero />
-      <Sponsors />
+      <Clients />
       <About />
       <HowItWorks />
       <Features />
