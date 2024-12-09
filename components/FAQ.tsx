@@ -4,6 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import Link from "next/link";
 
 interface FAQProps {
   question: string;
@@ -75,13 +76,13 @@ export const FAQ = () => {
 
       <h3 className="font-medium mt-4">
         Still have questions?{" "}
-        <a
+        <Link
           rel="noreferrer noopener"
-          href="#"
           className="text-primary transition-all border-primary hover:border-b-2"
+          href={`https://wa.me/+919764934519?text=Hello%21%20I%E2%80%99m%20interested%20in%20learning%20more%20about%20your%20services.%20Could%20you%20provide%20me%20with%20more%20details%3F`}
         >
           Contact us
-        </a>
+        </Link>
       </h3>
     </section>
   );

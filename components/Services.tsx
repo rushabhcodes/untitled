@@ -48,7 +48,7 @@ const serviceList: ServiceProps[] = [
 
 export const Services = () => {
   return (
-    <section className="container py-24 sm:py-32">
+    <section id="services" className="container py-24 sm:py-32">
       <div className=" gap-8 place-items-center">
         <div>
           <h2 className="text-3xl md:text-4xl font-bold">

@@ -1,70 +1,53 @@
+import Link from "next/link";
+import { LogoIcon } from "./Icons";
+
 export const Footer = () => {
   return (
-    <footer id="footer">
-      <hr className="w-11/12 mx-auto" />
-      <section className="grid lg:grid-cols-3 gap-10 py-10">
-        <div>
-          <div className="font-bold">Find us</div>
-          <div>9/501 West Kanti Nagar ,Shahdra ,Delhi - 51</div>
-        </div>
-        <div>
-          <div className="font-bold">Call us</div>
-          <div>+91 8287758779 , +91 8882758514</div>
-        </div>
-        <div>
-          <div className="font-bold">Mail us</div>
-          <div>info@devtonius.com</div>
-        </div>
-      </section>
-
+    <footer className="container" id="footer">
       <hr className="w-11/12   mx-auto" />
 
-      {/* <section className="container py-20 grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-x-12 gap-y-8">
-        <div className="col-span-full xl:col-span-2">
-          <a
-            rel="noreferrer noopener"
-            href="/"
-            className="font-bold text-xl flex"
-          >
-            <LogoIcon />
-            ShadcnUI/React
-          </a>
+      <section className="container py-20 grid md:grid-cols-4 xl:grid-cols-6 gap-x-12 gap-y-8">
+        <div className="col-span-full xl:col-span-2 flex flex-col">
+          <LogoIcon />
+          <div>
+            Crafting websites and graphic designs for businesses and startups.
+          </div>
         </div>
 
         <div className="flex flex-col gap-2">
           <h3 className="font-bold text-lg">Follow US</h3>
           <div>
-            <a
+            <Link
               rel="noreferrer noopener"
-              href="#"
+              href="https://www.instagram.com/devtonius/"
               className="opacity-60 hover:opacity-100"
             >
-              Github
-            </a>
+              Instagram
+            </Link>
           </div>
 
-          <div>
-            <a
+          {/* <div>
+            <Link
               rel="noreferrer noopener"
               href="#"
               className="opacity-60 hover:opacity-100"
             >
               Twitter
-            </a>
-          </div>
+            </Link>
+          </div> */}
 
-          <div>
-            <a
+          {/* <div>
+            <Link
               rel="noreferrer noopener"
               href="#"
               className="opacity-60 hover:opacity-100"
             >
               Dribbble
-            </a>
-          </div>
+            </Link>
+          </div> */}
         </div>
 
-        <div className="flex flex-col gap-2">
+        {/* <div className="flex flex-col gap-2">
           <h3 className="font-bold text-lg">Platforms</h3>
           <div>
             <a
@@ -95,108 +78,103 @@ export const Footer = () => {
               Desktop
             </a>
           </div>
-        </div>
+        </div> */}
 
         <div className="flex flex-col gap-2">
-          <h3 className="font-bold text-lg">About</h3>
+          <h3 className="font-bold text-lg">Useful Links</h3>
           <div>
-            <a
+            <Link
               rel="noreferrer noopener"
               href="#"
               className="opacity-60 hover:opacity-100"
             >
               Features
-            </a>
+            </Link>
           </div>
 
           <div>
-            <a
+            <Link
               rel="noreferrer noopener"
-              href="#"
+              href="#pricing"
               className="opacity-60 hover:opacity-100"
             >
               Pricing
-            </a>
+            </Link>
           </div>
 
           <div>
-            <a
+            <Link
               rel="noreferrer noopener"
-              href="#"
+              href="#faq"
               className="opacity-60 hover:opacity-100"
             >
               FAQ
-            </a>
+            </Link>
           </div>
         </div>
 
         <div className="flex flex-col gap-2">
           <h3 className="font-bold text-lg">Community</h3>
-          <div>
-            <a
+          {/* <div>
+            <Link
               rel="noreferrer noopener"
               href="#"
               className="opacity-60 hover:opacity-100"
             >
               Youtube
-            </a>
-          </div>
+            </Link>
+          </div> */}
 
           <div>
-            <a
+            <Link
               rel="noreferrer noopener"
-              href="#"
+              href="https://discord.gg/UwmUS9xKsF"
               className="opacity-60 hover:opacity-100"
             >
               Discord
-            </a>
+            </Link>
           </div>
 
-          <div>
-            <a
+          {/* <div>
+            <Link
               rel="noreferrer noopener"
               href="#"
               className="opacity-60 hover:opacity-100"
             >
               Twitch
-            </a>
-          </div>
-        </div>
-      </section> */}
-      <section className="grid lg:grid-cols-3 gap-10 py-10">
-        <div>
-          <div className="font-bold text-7xl pb-4">LOGO</div>
-          <div>
-            Crafting websites and graphic designs for businesses and startups.
-            Proudly served 117+ satisfied clients. Follow for our exciting
-            startup journey.
-          </div>
-        </div>
-        <div>
-          <div className="font-bold">Useful Links</div>
-          <div>
-            Home about services portfolio Contact About us Our Services Expert
-            Team Contact us Latest News
-          </div>
-        </div>
-        <div>
-          <div className="font-bold">Follow us</div>
-          <div> </div>
+            </Link>
+          </div> */}
         </div>
       </section>
+      <hr className="w-11/12 mx-auto" />
+      <section className="container justify-center grid lg:grid-cols-3 gap-10 py-10">
+        <div>
+          <div className="font-bold">Find us</div>
+          <div>Dahanu Agar, Maharashtra, India</div>
+        </div>
+        <div>
+          <div className="font-bold">Call us</div>
+          <div>+91 9764934519</div>
+        </div>
+        <div>
+          <div className="font-bold">Mail us</div>
+          <div>devtonius@gmail.com</div>
+        </div>
+      </section>
+
       <hr className="w-11/12   mx-auto" />
 
       <section className="container pt-5 text-center">
         <h3>
           &copy; 2024 Made with ❤️ by{" "}
-          <a
+          <Link
             rel="noreferrer noopener"
             target="_blank"
-            href="https://www.linkedin.com/in/rushabh-ganesh-patil/"
+            href="https://github.com/rushabhcodes"
             className="text-primary transition-all border-primary hover:border-b-2"
           >
             Rushabh Patil
-          </a>
+          </Link>
         </h3>
       </section>
     </footer>

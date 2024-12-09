@@ -1,12 +1,13 @@
 import { Button } from "./ui/button";
 import Image from "next/image";
 import web_designing from "@/assets/web_designing.png";
-import works from "@/assets/works.png"
+import works from "@/assets/works.png";
 
 import { ArrowTopRightIcon } from "@radix-ui/react-icons";
 
 import AvatarCircles from "./magicui/avatar-circles";
 import NumberTicker from "./magicui/number-ticker";
+import Link from "next/link";
 
 const avatarUrls = [
   "https://avatars.githubusercontent.com/u/16860528",
@@ -17,13 +18,13 @@ const avatarUrls = [
 
 export const Hero = () => {
   return (
-    <section>
+    <section id="hero">
       <div className=" relative container grid lg:grid-cols-4 place-items-center py-12 md:py-20 gap-10">
         <div className="text-center lg:text-start space-y-6 col-span-3">
           <main className="text-5xl md:text-7xl font-bold">
             <h1 className="inline">
-              THE DIGITAL{" "}
-              <div className="h-14 w-56 inline-block relative bg-gradient-to-r dark:from-transparent dark:to-indigo-700 from-white to-indigo-700 object-right-top">
+              <span>THE DIGITAL </span>
+              <div className="mt-2 mr-2 h-14 w-56 inline-block relative bg-gradient-to-r dark:from-transparent dark:to-indigo-700 from-white to-indigo-700 object-right-top">
                 <ArrowTopRightIcon className="h-8 w-8 inline-block absolute -top-3 -right-3 text-background bg-foreground rounded-full" />
               </div>
               <span className="inline bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-transparent bg-clip-text">
@@ -62,7 +63,7 @@ export const Hero = () => {
             </div>
             <div>
               <div className="font-extrabold text-3xl">
-                <NumberTicker value={3}     />+
+                <NumberTicker value={3} />+
               </div>
               <div>
                 <span className="block">YEARS</span>EXPERIENCE
@@ -75,27 +76,42 @@ export const Hero = () => {
         {/* <div className="shadow"></div> */}
       </div>
       <div className="flex gap-4">
-        <Button className="gap-2 rounded-full">
-          Reviews{" "}
-          <ArrowTopRightIcon className="w-6 h-6 p-1 text-background bg-foreground rounded-full" />
-        </Button>
+        <Link href={"#testimonials"}>
+          <Button className="gap-2 rounded-full" >
+            Reviews{" "}
+            <ArrowTopRightIcon className="w-6 h-6 p-1 text-background bg-foreground rounded-full" />
+          </Button>
+        </Link>
         <AvatarCircles numPeople={99} avatarUrls={avatarUrls} />
       </div>
       <div className="grid lg:grid-cols-2 gap-10 py-10">
         <div className="relative h-96 bg-gradient-to-r from-purple-500 via-indigo-500 to-blue-500  rounded-3xl">
-        <span className="absolute right-0 p-4 text-xl">
+          <span className="absolute right-0 p-4 text-xl">
             WORKS{" "}
             <ArrowTopRightIcon className="h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
           </span>
-          <Image src={works} alt={""} className="flex justify-center items-center pt-6 pl-16 " height={400} width={400} ></Image>
-       
+          <Image
+            src={works}
+            alt={""}
+            className="flex justify-center items-center pt-6 pl-16 "
+            height={400}
+            width={400}
+          ></Image>
         </div>
         <div className="h-96 relative bg-gradient-to-r from-[#F596D3]  to-[#D247BF] rounded-3xl lg:-top-16">
-          <span className="absolute right-0 p-4 text-xl">
-            SERVICES{" "}
-            <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
-          </span>
-          <Image src={web_designing} alt={""} className="flex justify-center items-center pt-10 pl-10 " height={500} width={500} ></Image>
+          <Link href={"#services"}>
+            <span className="absolute right-0 p-4 text-xl">
+              SERVICES{" "}
+              <ArrowTopRightIcon className=" h-6 w-6 inline-block -top-3 -right-3 text-background bg-foreground rounded-full" />
+            </span>
+            <Image
+              src={web_designing}
+              alt={""}
+              className="flex justify-center items-center pt-10 pl-10 "
+              height={500}
+              width={500}
+            ></Image>
+          </Link>
         </div>
       </div>
     </section>
