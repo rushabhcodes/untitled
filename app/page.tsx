@@ -16,12 +16,12 @@ import { Testimonials } from "@/components/Testimonials";
 export default function Home() {
   return (
     <div className="items-center justify-items-center min-h-screen px-8 pb-20 gap-16 sm:px-20 font-[family-name:var(--font-geist-sans)]">
-      <Navbar/>
+      <Navbar />
       <Hero />
       <Clients />
       <About />
       <HowItWorks />
-      <Features />
+      {/* <Features /> */}
       <Services />
       <Cta />
       <Testimonials />
