@@ -1,9 +1,12 @@
 import Image from "next/image";
 import logo from "@/assets/devtonius.png";
+import logo2 from "@/assets/devtonius_white.png";
 
 export const LogoIcon = () => {
-  return (
-    <Image src={logo} alt={""} width={"200"} height={"50"} className="white" ></Image>
+  return (<>
+    <Image src={logo} alt={""} width={"200"} height={"50"} className="white dark:hidden" ></Image>
+    <Image src={logo2} alt={""} width={"200"} height={"50"} className="white hidden dark:block" ></Image>
+    </>
   );
 };
 

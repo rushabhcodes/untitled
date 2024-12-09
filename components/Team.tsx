@@ -7,13 +7,15 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Facebook, Instagram, Linkedin } from "lucide-react";
+
+import { Facebook, Instagram, Linkedin, Twitter, Github } from "lucide-react";
 
 interface TeamProps {
   imageUrl: string;
   name: string;
   position: string;
   socialNetworks: SociaNetworkslProps[];
+  about?: string;
 }
 
 interface SociaNetworkslProps {
@@ -23,11 +25,36 @@ interface SociaNetworkslProps {
 
 const teamList: TeamProps[] = [
   {
-    imageUrl: "https://i.pravatar.cc/150?img=35",
-    name: "Emma Smith",
+    imageUrl: "https://github.com/harm04.png",
+    name: "Harsh Mali",
     position: "Product Manager",
     socialNetworks: [
       {
+        name: "Github",
+        url: "https://github.com/harm04",
+      },
+      {
+        name: "Linkedin",
+        url: "https://www.linkedin.com/in/harm04",
+      },
+      {
+        name: "Facebook",
+        url: "https://www.facebook.com/",
+      },
+      {
+        name: "Instagram",
+        url: "https://www.instagram.com/",
+      },
+    ],
+    about:
+      "Harsh oversees product planning, ensuring every product meets customer needs and company goals.",
+  },
+  {
+    imageUrl: "https://github.com/devesh36.png",
+    name: "Devesh Rathod",
+    position: "Founder",
+    socialNetworks: [
+      {
         name: "Linkedin",
         url: "https://www.linkedin.com/in/leopoldo-miranda/",
       },
@@ -40,56 +67,33 @@ const teamList: TeamProps[] = [
         url: "https://www.instagram.com/",
       },
     ],
+    about:
+      "Devesh is the visionary founder of Devtonius, passionate about solving real-world problems through innovation.",
   },
   {
-    imageUrl: "https://i.pravatar.cc/150?img=60",
-    name: "John Doe",
+    imageUrl: "https://github.com/rushabhcodes.png",
+    name: "Rushabh Patil",
     position: "Tech Lead",
     socialNetworks: [
       {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
+        name: "Github",
+        url: "https://github.com/rushabhcodes",
       },
       {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
+        name: "Twitter",
+        url: "https://twitter.com/rushabhstwt",
+      },
+      {
+        name: "Linkedin",
+        url: "https://www.linkedin.com/in/rushabh-ganesh-patil/",
       },
       {
         name: "Instagram",
-        url: "https://www.instagram.com/",
+        url: "https://www.instagram.com/rushabhsig",
       },
     ],
-  },
-  {
-    imageUrl: "https://i.pravatar.cc/150?img=36",
-    name: "Ashley Ross",
-    position: "Frontend Developer",
-    socialNetworks: [
-      {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
-      },
-
-      {
-        name: "Instagram",
-        url: "https://www.instagram.com/",
-      },
-    ],
-  },
-  {
-    imageUrl: "https://i.pravatar.cc/150?img=17",
-    name: "Bruce Rogers",
-    position: "Backend Developer",
-    socialNetworks: [
-      {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
-      },
-      {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
-      },
-    ],
+    about:
+      "Rushabh leads the tech team, ensuring scalable and high-performing applications are built.",
   },
 ];
 
@@ -104,14 +108,15 @@ export const Team = () => {
 
       case "Instagram":
         return <Instagram size="20" />;
+      case "Github":
+        return <Github size="20" />;
+      case "Twitter":
+        return <Twitter size="20" />;
     }
   };
 
   return (
-    <section
-      id="team"
-      className="container py-24 sm:py-32"
-    >
+    <section id="team" className="container py-24 sm:py-32">
       <h2 className="text-3xl md:text-4xl font-bold">
         <span className="bg-gradient-to-b from-primary/60 to-primary text-transparent bg-clip-text">
           Our Dedicated{" "}
@@ -120,13 +125,13 @@ export const Team = () => {
       </h2>
 
       <p className="mt-4 mb-10 text-xl text-muted-foreground">
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis
-        dolor pariatur sit!
+        Meet the passionate minds driving innovation and excellence at
+        Devtonius.
       </p>
 
-      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 gap-y-10">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 gap-y-10">
         {teamList.map(
-          ({ imageUrl, name, position, socialNetworks }: TeamProps) => (
+          ({ imageUrl, name, position, socialNetworks, about }: TeamProps) => (
             <Card
               key={name}
               className="bg-muted/50 relative mt-8 flex flex-col justify-center items-center"
@@ -144,7 +149,7 @@ export const Team = () => {
               </CardHeader>
 
               <CardContent className="text-center pb-2">
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                <p>{about}</p>
               </CardContent>
 
               <CardFooter>
