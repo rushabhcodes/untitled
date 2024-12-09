@@ -10,16 +10,16 @@ import NumberTicker from "./magicui/number-ticker";
 import Link from "next/link";
 
 const avatarUrls = [
-  "https://avatars.githubusercontent.com/u/16860528",
-  "https://avatars.githubusercontent.com/u/20110627",
-  "https://avatars.githubusercontent.com/u/106103625",
+  "https://github.com/rushabhcodes.png",
+  "https://github.com/harm04.png",
+  "https://github.com/devesh36.png",
   "https://avatars.githubusercontent.com/u/59228569",
 ];
 
 export const Hero = () => {
   return (
     <section id="hero">
-      <div className=" relative container grid lg:grid-cols-4 place-items-center py-12 md:py-20 gap-10">
+      <div className="pl-0 md:pl-8 relative container grid lg:grid-cols-4 place-items-center py-12 md:py-20 gap-10">
         <div className="text-center lg:text-start space-y-6 col-span-3">
           <main className="text-5xl md:text-7xl font-bold">
             <h1 className="inline">
@@ -77,12 +77,12 @@ export const Hero = () => {
       </div>
       <div className="flex gap-4">
         <Link href={"#testimonials"}>
-          <Button className="gap-2 rounded-full" >
+          <Button className="gap-2 rounded-full">
             Reviews{" "}
             <ArrowTopRightIcon className="w-6 h-6 p-1 text-background bg-foreground rounded-full" />
           </Button>
         </Link>
-        <AvatarCircles numPeople={99} avatarUrls={avatarUrls} />
+        <AvatarCircles numPeople={2} avatarUrls={avatarUrls} />
       </div>
       <div className="grid lg:grid-cols-2 gap-10 py-10">
         <div className="relative h-96 bg-gradient-to-r from-purple-500 via-indigo-500 to-blue-500  rounded-3xl">

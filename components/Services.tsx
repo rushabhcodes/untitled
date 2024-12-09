@@ -1,5 +1,5 @@
 import { Card, CardDescription, CardHeader, CardTitle } from "./ui/card";
-import { MagnifierIcon, WalletIcon, ChartIcon } from "./Icons";
+import Image from "next/image";
 
 interface ServiceProps {
   title: string;
@@ -12,37 +12,79 @@ const serviceList: ServiceProps[] = [
     title: "Website Development",
     description:
       "Creating visually appealing and user-centered designs that ensure seamless and engaging user experiences.",
-    icon: <ChartIcon />,
+    icon: (
+      <Image
+        width="94"
+        height="94"
+        src="https://img.icons8.com/3d-fluency/94/website.png"
+        alt="website"
+      />
+    ),
   },
   {
     title: "App Development",
     description:
       "Building intuitive and scalable mobile and web applications tailored to meet your business needs.",
-    icon: <WalletIcon />,
+    icon: (
+      <Image
+        width="94"
+        height="94"
+        src="https://img.icons8.com/3d-fluency/94/source-code.png"
+        alt="source-code"
+      />
+    ),
   },
   {
     title: "Search Engine Optimization (SEO)",
     description:
       "Boosting your online presence with result-oriented strategies that improve search rankings and drive organic traffic.",
-    icon: <MagnifierIcon />,
+    icon: (
+      <Image
+        width="94"
+        height="94"
+        src="https://img.icons8.com/3d-fluency/94/positive-dynamic.png"
+        alt="positive-dynamic"
+      />
+    ),
   },
   {
     title: "UI/UX Design",
     description:
       "Creating visually appealing and user-centered designs that ensure seamless and engaging user experiences.",
-    icon: <ChartIcon />,
+    icon: (
+      <Image
+        width="94"
+        height="94"
+        src="https://img.icons8.com/3d-fluency/94/web.png"
+        alt="web"
+      />
+    ),
   },
   {
     title: "E-Commerce Solutions",
     description:
       "Crafting customized e-commerce platforms to simplify online transactions and maximize sales.",
-    icon: <WalletIcon />,
+    icon: (
+      <Image
+        width="94"
+        height="94"
+        src="https://img.icons8.com/3d-fluency/94/e-commerce.png"
+        alt="e-commerce"
+      />
+    ),
   },
   {
     title: "Web Hosting",
     description:
       "Providing reliable, secure, and high-performance hosting solutions to keep your websites and applications online 24/7.",
-    icon: <MagnifierIcon />,
+    icon: (
+      <Image
+        width="94"
+        height="94"
+        src="https://img.icons8.com/3d-fluency/94/cloud-development.png"
+        alt="cloud-development"
+      />
+    ),
   },
 ];
 

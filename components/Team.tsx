@@ -34,16 +34,16 @@ const teamList: TeamProps[] = [
         url: "https://github.com/harm04",
       },
       {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/harm04",
+        name: "Twitter",
+        url: "https://x.com/Harm_Mali",
       },
       {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
+        name: "Linkedin",
+        url: "https://www.linkedin.com/in/harsh-mali-b5399a2a7/",
       },
       {
         name: "Instagram",
-        url: "https://www.instagram.com/",
+        url: "https://www.instagram.com/_harm04/profilecard/",
       },
     ],
     about:
@@ -55,16 +55,20 @@ const teamList: TeamProps[] = [
     position: "Founder",
     socialNetworks: [
       {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
+        name: "Github",
+        url: "https://github.com/devesh36",
       },
       {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
+        name: "Twitter",
+        url: "https://x.com/devesh__31",
+      },
+      {
+        name: "Linkedin",
+        url: "https://www.linkedin.com/in/devesh-rathod-3a680024a/",
       },
       {
         name: "Instagram",
-        url: "https://www.instagram.com/",
+        url: "https://www.instagram.com/_devesh_rathod_/",
       },
     ],
     about:

@@ -2,7 +2,7 @@
 const nextConfig = {
     reactStrictMode: true,
     images: {
-        domains: ['icons8.com'],
+        domains: ['img.icons8.com', 'icons8.com'],
     },
     async headers() {
         return [
