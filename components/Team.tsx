@@ -109,6 +109,10 @@ const teamList: TeamProps[] = [
         url: "https://github.com/greeshhma",
       },
       {
+        name: "Twitter",
+        url: "https://twitter.com/greeshhma_",
+      },
+      {
         name: "Linkedin",
         url: "https://www.linkedin.com/in/greeshma-raut-41344b333",
       },

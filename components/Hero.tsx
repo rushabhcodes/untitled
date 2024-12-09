@@ -1,13 +1,14 @@
+"use client";
 import { Button } from "./ui/button";
 import Image from "next/image";
 import web_designing from "@/assets/web_designing.png";
 import works from "@/assets/works.png";
-
+import { AnimatePresence, motion } from "framer-motion";
 import { ArrowTopRightIcon } from "@radix-ui/react-icons";
-
 import AvatarCircles from "./magicui/avatar-circles";
 import NumberTicker from "./magicui/number-ticker";
 import Link from "next/link";
+import React from "react";
 
 const avatarUrls = [
   "https://github.com/rushabhcodes.png",
@@ -17,6 +18,26 @@ const avatarUrls = [
 ];
 
 export const Hero = () => {
+  const words = [
+    "FINEST",
+    "CREATIVE",
+    "INNOVATIVE",
+    "DYNAMIC",
+    "SMART",
+    "EFFICIENT",
+    "RELIABLE",
+    "CUSTOM",
+    "UNIQUE",
+    "IMPACTFUL",
+  ];
+  const [index, setIndex] = React.useState(0);
+  React.useEffect(() => {
+    const interval = setInterval(() => {
+      setIndex((prevIndex) => (prevIndex + 1) % words.length);
+    }, 3000);
+    // Clean up interval on unmount
+    return () => clearInterval(interval);
+  }, []);
   return (
     <section id="hero">
       <div className="pl-0 md:pl-8 relative container grid lg:grid-cols-4 place-items-center py-12 md:py-20 gap-10">
@@ -33,20 +54,21 @@ export const Hero = () => {
             </h1>{" "}
             FOR{" "}
             <h2 className="inline">
-              <span className="inline bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-transparent bg-clip-text">
-                FINEST
-              </span>{" "}
+              <AnimatePresence mode="popLayout">
+                <motion.div
+                  key={words[index]}
+                  initial={{ opacity: 0, y: -50 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 50 }}
+                  transition={{ duration: 0.5 }}
+                  className="inline bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-transparent bg-clip-text text-center tracking-[-0.02em] drop-shadow-sm md:leading-[5rem]"
+                >
+                  {words[index]}
+                </motion.div>
+              </AnimatePresence>{" "}
               SOLUTIONS
             </h2>
           </main>
-
-          {/* <p className="text-xl text-muted-foreground md:w-10/12 mx-auto lg:mx-0">
-            Take your Business to the next level with our creative solutions.
-          </p>
-
-          <div className="space-y-4 md:space-y-0 md:space-x-4">
-            <Button className="w-full md:w-1/3">Get Started</Button>
-          </div> */}
         </div>
 
         {/* Hero cards sections */}
