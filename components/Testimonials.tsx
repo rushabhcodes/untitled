@@ -16,14 +16,14 @@ interface TestimonialProps {
 
 const testimonials: TestimonialProps[] = [
   {
-    image: "https://github.com/rushabhcodes.png",
+    image: "https://res.cloudinary.com/dffovm6ig/image/upload/v1733751902/Legalconsultio_uyekru.png",
     name: "Prakash Thakkar",
     userName: "@legalconsultio",
     comment:
       "Working with Devtoniius was an absolute delight! They delivered a beautiful website that exceeded our expectations. The team was professional, communicative, and delivered on time.",
   },
   {
-    image: "https://github.com/shadcn.png",
+    image: "https://res.cloudinary.com/dffovm6ig/image/upload/v1733752226/he_si6eok.jpg",
     name: "Hardik Mali",
     userName: "@hardik_events",
     comment:

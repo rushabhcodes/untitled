@@ -12,8 +12,8 @@ import Link from "next/link";
 const avatarUrls = [
   "https://github.com/rushabhcodes.png",
   "https://github.com/harm04.png",
-  "https://github.com/devesh36.png",
-  "https://avatars.githubusercontent.com/u/59228569",
+  "https://res.cloudinary.com/dffovm6ig/image/upload/v1733752226/he_si6eok.jpg",
+  "https://res.cloudinary.com/dffovm6ig/image/upload/v1733751902/Legalconsultio_uyekru.png",
 ];
 
 export const Hero = () => {

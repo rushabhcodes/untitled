@@ -99,6 +99,27 @@ const teamList: TeamProps[] = [
     about:
       "Rushabh leads the tech team, ensuring scalable and high-performing applications are built.",
   },
+  {
+    imageUrl: "https://github.com/greeshhma.png",
+    name: "Greeshma Raut",
+    position: "Frontend Developer",
+    socialNetworks: [
+      {
+        name: "Github",
+        url: "https://github.com/greeshhma",
+      },
+      {
+        name: "Linkedin",
+        url: "https://www.linkedin.com/in/greeshma-raut-41344b333",
+      },
+      {
+        name: "Instagram",
+        url: "https://www.instagram.com/_greeshhma._",
+      },
+    ],
+    about:
+      "Greeshma is a frontend developer, creating visually appealing and user-friendly interfaces.",
+  },
 ];
 
 export const Team = () => {
@@ -133,7 +154,7 @@ export const Team = () => {
         Devtonius.
       </p>
 
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 gap-y-10">
+      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 gap-y-10">
         {teamList.map(
           ({ imageUrl, name, position, socialNetworks, about }: TeamProps) => (
             <Card

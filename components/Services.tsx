@@ -61,15 +61,15 @@ const serviceList: ServiceProps[] = [
     ),
   },
   {
-    title: "E-Commerce Solutions",
+    title: "Legal service",
     description:
-      "Crafting customized e-commerce platforms to simplify online transactions and maximize sales.",
+      "Provide Legal services to help you protect your business and intellectual property.",
     icon: (
       <Image
-        width="94"
-        height="94"
-        src="https://img.icons8.com/3d-fluency/94/e-commerce.png"
-        alt="e-commerce"
+        width="100"
+        height="100"
+        src="https://img.icons8.com/3d-fluency/100/scales.png"
+        alt="scales"
       />
     ),
   },

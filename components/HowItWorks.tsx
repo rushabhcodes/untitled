@@ -9,12 +9,12 @@ interface FeatureProps {
 
 const features: FeatureProps[] = [
   {
-    icon: <MedalIcon />,
+    icon: <MapIcon />,
     title: "Personal Connection",
     description: "We Build a Personal Connection with All Startup Owners",
   },
   {
-    icon: <MapIcon />,
+    icon: <MedalIcon />,
     title: "100% Trust ",
     description: "We give 100% trust to our clients and their startups.",
   },

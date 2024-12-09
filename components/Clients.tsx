@@ -1,6 +1,4 @@
-import { Radar } from "lucide-react";
 import Image from "next/image";
-import legalconsultion from "@/assets/Legalconsultio.png";
 interface ClientProps {
   icon: JSX.Element;
   name: string;
@@ -9,12 +7,28 @@ interface ClientProps {
 const clients: ClientProps[] = [
   {
     icon: (
-      <Image src={legalconsultion} alt={""} width={"75"} height={"75"}></Image>
+      <Image
+        src={
+          "https://res.cloudinary.com/dffovm6ig/image/upload/v1733751902/Legalconsultio_uyekru.png"
+        }
+        alt={""}
+        width={"75"}
+        height={"75"}
+      ></Image>
     ),
     name: "Legalconsultio",
   },
   {
-    icon: <Radar size={34} />,
+    icon: (
+      <Image
+        src={
+          "https://res.cloudinary.com/dffovm6ig/image/upload/v1733752226/he_si6eok.jpg"
+        }
+        alt={""}
+        width={"75"}
+        height={"75"}
+      ></Image>
+    ),
     name: "Hardik Events",
   },
 ];

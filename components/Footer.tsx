@@ -173,7 +173,7 @@ export const Footer = () => {
             href="https://github.com/rushabhcodes"
             className="text-primary transition-all border-primary hover:border-b-2"
           >
-            Rushabh Patil
+            Devtonius Team
           </Link>
         </h3>
       </section>
