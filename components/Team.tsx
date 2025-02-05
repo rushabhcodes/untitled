@@ -124,31 +124,6 @@ const teamList: TeamProps[] = [
     about:
       "Greeshma is a frontend developer, creating visually appealing and user-friendly interfaces.",
   },
-  {
-    imageUrl: "https://github.com/Nueralinkk.png",
-    name: "Ankit Purohit",
-    position: "Marketing Head",
-    socialNetworks: [
-      {
-        name: "Github",
-        url: "https://github.com/Nueralinkk",
-      },
-      {
-        name: "Twitter",
-        url: "https://x.com/iamcool27835150",
-      },
-      {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/purohit-ankit-377b582b4",
-      },
-      {
-        name: "Instagram",
-        url: "https://www.instagram.com/ankit_.purohit",
-      },
-    ],
-    about:
-      "Ankit is a dynamic marketing professional, excelling at building brand strategies, engaging audiences, and driving growth through innovative campaigns.",
-  },
 ];
 
 export const Team = () => {
