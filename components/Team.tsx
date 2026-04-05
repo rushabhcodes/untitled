@@ -52,7 +52,7 @@ const teamList: TeamProps[] = [
   {
     imageUrl: "https://github.com/devesh36.png",
     name: "Devesh Rathod",
-    position: "Founder",
+    position: "Full Stack Dev Intern",
     socialNetworks: [
       {
         name: "Github",
@@ -72,7 +72,7 @@ const teamList: TeamProps[] = [
       },
     ],
     about:
-      "Devesh is the visionary founder of Devtonius, passionate about solving real-world problems through innovation.",
+      "Devesh is a full-stack development intern at Devtonius, actively building innovative solutions and expanding his expertise across diverse projects.",
   },
   {
     imageUrl: "https://github.com/rushabhcodes.png",
